@@ -31,16 +31,21 @@ export const weekHours: Hours[] = [
 ];
 
 /** Оценката е од претходната локација и така мора да пишува на страницата. */
-export const rating = { value: 4.4, count: 458 };
+export const rating = {
+  value: 4.4,
+  count: 458,
+  place: { mk: "Веранда Илинденска", en: "Veranda Ilindenska" },
+  url: "https://www.google.com/maps/search/?api=1&query=Veranda+Ilindenska+Skopje",
+};
 
-/** Само текстови што ни ги дал ресторанот. Под секој пишува од каде е. До три, празните места се означени. */
-export const reviews: { text: { mk: string; en: string }; from: { mk: string; en: string }; initials: string; confirmed: boolean }[] = [
+/** Само текстови што ни ги дал ресторанот. Под секој пишува од каде е. stars само ако гостинот навистина дал оценка. До три, празните места се означени. */
+export const reviews: { text: { mk: string; en: string }; from: { mk: string; en: string }; initials: string; stars?: number; confirmed: boolean }[] = [
   {
     text: {
       mk: "Висококвалитетна скара на жар. Специјалитети од месо. Домашни готвени јадења. Салати и мезиња. Секогаш свежо и квалитетно.",
       en: "High-quality charcoal grill. Meat specialities. Home-cooked dishes. Salads and meze. Always fresh, always good quality.",
     },
-    from: { mk: "Опис на Веранда Илинденска, Google", en: "About Veranda Ilindenska, Google" },
+    from: { mk: "Веранда Илинденска, опис", en: "Veranda Ilindenska, about" },
     initials: "ZT",
     // Да се потврди пред објавување.
     confirmed: false,

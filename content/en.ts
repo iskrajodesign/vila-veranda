@@ -41,10 +41,9 @@ export const en: Dictionary = {
   events: { label: "Celebrations", text: "A birthday, an anniversary or dinner with everyone you love. Call us and we will arrange your celebration together." },
   reviews: {
     title: "What our guests say",
-    outOf: "out of 5 on Google",
-    count: "reviews of our previous location.",
+    basedOn: "Based on", count: "reviews of our previous location", seeOn: "See on Google",
     missing: "guest review",
-    missingName: "name, Google",
+    missingName: "name",
   },
   gallery: { title: "Gallery", open: "Open photo", close: "Close", next: "Next", previous: "Previous" },
   photos: {
