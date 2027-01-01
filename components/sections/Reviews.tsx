@@ -35,7 +35,7 @@ export const Reviews = ({ lang, t }: SectionProps) => (
     <ReviewCards label={t.reviews.title} previous={t.gallery.previous} next={t.gallery.next}>
       {reviews.map((r) => (
         <li key={r.text.mk}>
-          <div><span className="initials" aria-hidden>{r.initials}</span><p><b>{r.initials}</b>{r.from[lang]}</p><Google size={20} /></div>
+          <div><span className="initials" aria-hidden>{r.initials}</span><p><b>{r.initials}</b>{r.confirmed ? r.from[lang] : <Missing>{r.from[lang]}</Missing>}</p><Google size={20} /></div>
           {r.stars && <Stars value={r.stars} />}
           <blockquote>{r.text[lang]}</blockquote>
         </li>

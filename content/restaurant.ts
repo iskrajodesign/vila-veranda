@@ -45,9 +45,10 @@ export const reviews: { text: { mk: string; en: string }; from: { mk: string; en
       mk: "Висококвалитетна скара на жар. Специјалитети од месо. Домашни готвени јадења. Салати и мезиња. Секогаш свежо и квалитетно.",
       en: "High-quality charcoal grill. Meat specialities. Home-cooked dishes. Salads and meze. Always fresh, always good quality.",
     },
-    from: { mk: "Веранда Илинденска, опис", en: "Veranda Ilindenska, about" },
-    initials: "ZT",
-    // Да се потврди пред објавување.
+    from: { mk: "пример", en: "sample" },
+    initials: "MA",
+    stars: 5,
+    // Пример за изглед: текстот е опис од ресторанот. Додека е false, на картичката пишува „пример“.
     confirmed: false,
   },
 ];
