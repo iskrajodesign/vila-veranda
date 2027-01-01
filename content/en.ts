@@ -11,6 +11,16 @@ export const en: Dictionary = {
   actions: { reserve: "Reserve your table", fullMenu: "See the full menu", call: "Call us", back: "Back to home" },
   name: "Villa Veranda",
   temporary: "Temporary picture",
+  offer: {
+    title: "Old New Year's Eve",
+    date: "Wednesday, 13 January 2027",
+    text: "One more reason to raise a glass. Celebrate at Villa Veranda with charcoal grill, meze and the people you love.",
+    evening: "The evening",
+    missing: "programme, menu and price from the restaurant",
+    reserve: "Reserve",
+    menu: "Menu",
+    close: "Close",
+  },
   hero: { title: "A new chapter.", tagline: "A timeless story." },
   story: {
     label: "Our story",

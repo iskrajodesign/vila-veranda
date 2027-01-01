@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { Offer } from "@/components/Offer";
 import { MobileBar } from "@/components/MobileBar";
 import { Contact } from "@/components/sections/Contact";
 import { Gallery } from "@/components/sections/Gallery";
@@ -37,6 +38,7 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
         <Contact {...props} />
       </main>
       <Footer {...props} />
+      <Offer lang={lang} t={t.offer} />
       <MobileBar call={t.actions.call} reserve={t.actions.reserve} />
     </>
   );

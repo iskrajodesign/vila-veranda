@@ -64,6 +64,18 @@ export function BookingForm({ lang, t, calendar }: { lang: Lang; t: Dictionary["
     return () => { current = false; };
   }, [date, guests, key]);
 
+  // Банерот за прослава го избира својот датум.
+  useEffect(() => {
+    const pick = (e: Event) => {
+      const day = (e as CustomEvent<string>).detail;
+      setDone(false);
+      setPicked(day);
+      form.current?.querySelector(`[value="${day}"]`)?.closest(".cell")?.scrollIntoView({ block: "nearest", inline: "center" });
+    };
+    window.addEventListener("booking-date", pick);
+    return () => window.removeEventListener("booking-date", pick);
+  }, []);
+
   useEffect(() => { if (done) result.current?.focus(); }, [done]);
 
   const party = `${guests} ${guests === 1 ? t.guestOne : t.guestMany}`;
