@@ -29,7 +29,7 @@ address { font-style: normal; }
 section { position: relative; }
 main > section { padding: clamp(76px, 11vw, 184px) var(--pad); }
 
-h1, h2, .wordmark { font-family: var(--forum); line-height: 1.02; text-wrap: balance; }
+h1, h2 { font-family: var(--forum); line-height: 1.02; text-wrap: balance; }
 h2 { font-size: clamp(2.625rem, 6.2vw, 6.5rem); }
 em, blockquote { font-family: var(--italic); font-style: italic; font-weight: 300; }
 .sand { background: var(--sand); color: var(--olive); }
@@ -58,8 +58,8 @@ em, blockquote { font-family: var(--italic); font-style: italic; font-weight: 30
 .header nav { display: flex; gap: inherit; }
 .header nav a, .language { color: var(--gold); padding-block: 12px; }
 .header nav a:hover, .language:hover, .footer a:hover { text-decoration: underline; text-underline-offset: 6px; }
-.wordmark { font-size: clamp(1.4375rem, 2vw, 1.9375rem); letter-spacing: 0.07em; text-transform: uppercase; white-space: nowrap; }
-.header .wordmark { margin-right: auto; padding-block: 8px; }
+.logo { margin-right: auto; }
+.logo img { width: auto; height: 54px; }
 .language { min-width: 44px; text-align: center; }
 .burger { display: none; width: 44px; height: 44px; place-content: center; gap: 9px; }
 .burger i { display: block; width: 28px; height: 1.5px; background: var(--gold); }
@@ -81,7 +81,8 @@ main > .hero { height: calc(100svh - var(--bar)); min-height: 600px; padding: 0 
 .story-head { display: grid; grid-template-columns: 7fr 4fr; gap: 26px 8vw; align-items: end; margin-bottom: clamp(34px, 4.4vw, 72px); }
 .story-head .label { margin-bottom: 14px; }
 .story-head > p { font-size: 1.3125rem; }
-.story .photo { height: min(82vh, 56vw); }
+.story-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.story .photo { height: min(96vh, 60vw); }
 .caption { margin-top: 14px; font-size: 1.125rem; }
 
 /* Мени */
@@ -137,7 +138,7 @@ main > .hero { height: calc(100svh - var(--bar)); min-height: 600px; padding: 0 
 
 /* Галерија */
 .gallery h2 { margin-bottom: clamp(30px, 4vw, 60px); }
-.mosaic { display: grid; grid-template-columns: 11fr 11fr 10fr; grid-template-rows: 3fr 1fr 6fr; gap: 14px; height: 76vw; max-height: 1180px; }
+.mosaic { display: grid; grid-template-columns: 11fr 11fr 10fr; grid-template-rows: 3fr 1fr 6fr 4.5fr; gap: 14px; height: 106vw; max-height: 1640px; }
 .mosaic button { display: block; position: relative; width: 100%; height: 100%; overflow: hidden; }
 .mosaic img { object-fit: cover; }
 .mosaic li:nth-child(1) { grid-area: 1 / 1; }
@@ -225,10 +226,10 @@ legend { color: var(--gold); margin-bottom: 12px; padding: 0; }
 /* Контакт */
 .contact { display: grid; grid-template-columns: 7fr 5fr; gap: 44px 7vw; align-items: end; }
 .contact .photo { height: min(74vh, 44vw); }
-.contact .photo img { object-position: top; }
+.contact .photo img { object-position: 50% 62%; }
 .contact h2 { margin-bottom: 26px; }
 address { font-size: 1.375rem; line-height: 1.55; }
-address a { display: inline-block; }
+address a { display: inline-block; overflow-wrap: anywhere; }
 .status { margin-top: 30px; color: var(--brown); font-weight: 600; }
 dl { margin-top: 12px; }
 dl > div { display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid var(--rule); padding-block: 12px; }
@@ -238,8 +239,8 @@ dd { font: 400 1.375rem/1.35 var(--forum); white-space: nowrap; }
 /* Футер */
 .footer { background: var(--olive); border-top: 1px solid var(--line); padding: clamp(56px, 6vw, 100px) var(--pad) 26px; }
 .footer-main { display: grid; grid-template-columns: 4fr 2fr 3fr 4fr; gap: 44px 4vw; }
-.footer .wordmark { font-size: clamp(2rem, 2.6vw, 2.75rem); }
-.footer-tagline { font-size: 1.375rem; color: var(--gold); margin-block: 6px 30px; }
+.sign { width: 100%; max-width: 340px; height: auto; }
+.footer-tagline { font-size: 1.375rem; color: var(--gold); margin-block: 16px 24px; }
 .footer .label { text-wrap: initial; margin-bottom: 8px; }
 .footer a { text-decoration: none; }
 .footer-main nav a { display: block; padding-block: 5px; }
@@ -294,15 +295,18 @@ dd { font: 400 1.375rem/1.35 var(--forum); white-space: nowrap; }
   :root { --bar: 64px; }
   .header nav { display: none; }
   .burger { display: grid; }
+  .logo img { height: 46px; }
   main > .hero { min-height: 540px; }
   .story-head, .menu, .events, .reviews, .reservations, .contact, .menu-list section { grid-template-columns: minmax(0, 1fr); }
   .story .photo, .moment .photo, .contact .photo, .stage { height: 112vw; max-height: 74svh; }
   .contact .photo { height: 88vw; }
   .stage { order: -1; }
-  .mosaic { grid-template-columns: 1fr 1fr; grid-template-rows: 34vw 66vw 58vw; gap: 8px; height: auto; }
+  .mosaic { grid-template-columns: 1fr 1fr; grid-template-rows: 34vw 66vw 58vw 44vw 60vw; gap: 8px; height: auto; }
   .mosaic li:nth-child(3) { grid-area: 2 / 1 / 3 / 3; }
   .mosaic li:nth-child(4) { grid-area: 3 / 1; }
   .mosaic li:nth-child(5) { grid-area: 3 / 2; }
+  .mosaic li:nth-child(8) { grid-column: 1 / 3; }
+  .story-photos { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .offer-box { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 58px 20px 26px; }
   .offer-actions { grid-template-columns: 1fr 1fr; gap: 10px; }
   .offer .button { padding-inline: 6px; font-size: 1.125rem; }
@@ -310,7 +314,7 @@ dd { font: 400 1.375rem/1.35 var(--forum); white-space: nowrap; }
   .sprig.two { display: none; }
   .footer { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
   .subpage + .footer { padding-bottom: 26px; }
-  .footer-main { grid-template-columns: 1fr 1fr; }
+  .footer-main { grid-template-columns: 5fr 8fr; gap: 44px 16px; }
   .footer-main > :first-child, .footer-hours { grid-column: 1 / -1; }
   .mobile-bar {
     position: fixed; inset: auto 0 0; z-index: 20; display: grid; grid-template-columns: 2fr 3fr;

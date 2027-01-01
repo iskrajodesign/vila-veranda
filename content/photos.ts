@@ -1,17 +1,21 @@
 import type { StaticImageData } from "next/image";
+import beans from "@/images/beans.jpg";
+import booth from "@/images/booth.jpg";
 import bread from "@/images/bread.jpg";
 import cheese from "@/images/cheese.jpg";
+import eggs from "@/images/eggs.jpg";
 import grill from "@/images/grill.jpg";
 import hall from "@/images/hall.jpg";
+import loft from "@/images/loft.jpg";
 import meat from "@/images/meat.jpg";
-import night from "@/images/night.jpg";
 import pot from "@/images/pot.jpg";
-import room from "@/images/room.jpg";
 import salad from "@/images/salad.jpg";
-import spread from "@/images/spread.jpg";
-import table from "@/images/table.jpg";
-import toast from "@/images/toast.jpg";
+import soup from "@/images/soup.jpg";
+import spoon from "@/images/spoon.jpg";
+import steak from "@/images/steak.jpg";
+import stew from "@/images/stew.jpg";
+import byWindow from "@/images/window.jpg";
 import type { Dictionary } from "@/content";
 
 export type PhotoKey = keyof Dictionary["photos"];
-export const photos: Record<PhotoKey, StaticImageData> = { bread, cheese, grill, hall, meat, night, pot, room, salad, spread, table, toast };
+export const photos: Record<PhotoKey, StaticImageData> = { beans, booth, bread, cheese, eggs, grill, hall, loft, meat, pot, salad, soup, spoon, steak, stew, window: byWindow };

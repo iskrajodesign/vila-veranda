@@ -1,6 +1,7 @@
+import Image from "next/image";
+import sign from "@/images/sign.jpg";
 import type { Dictionary, Lang } from "@/content";
 import { restaurant as r } from "@/content/restaurant";
-import { Missing } from "./Missing";
 import { Social } from "./Social";
 
 const sections = ["story", "menu", "gallery", "contact", "reservations"] as const;
@@ -9,7 +10,7 @@ export const Footer = ({ lang, t }: { lang: Lang; t: Dictionary }) => (
   <footer className="footer">
     <div className="footer-main">
       <div>
-        <p className="wordmark">{t.name}</p>
+        <Image className="sign" src={sign} alt={t.logo} sizes="(max-width: 860px) 100vw, 340px" placeholder="blur" />
         <p className="footer-tagline"><em>{t.hero.tagline}</em></p>
         <h2 className="label">{t.footer.follow}</h2>
         <Social />
@@ -24,7 +25,7 @@ export const Footer = ({ lang, t }: { lang: Lang; t: Dictionary }) => (
           {r.street[lang]} {r.streetNumber}<br />
           {r.postcode} {r.city[lang]}<br />
           <a href={`tel:${r.phone.link}`}>{r.phone.display}</a><br />
-          {r.email ? <a href={`mailto:${r.email}`}>{r.email}</a> : <Missing>{t.missing.email}</Missing>}
+          <a href={`mailto:${r.email}`}>{r.email}</a>
         </address>
       </div>
       <div className="footer-hours">

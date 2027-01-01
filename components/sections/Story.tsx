@@ -10,7 +10,10 @@ export const Story = ({ t }: SectionProps) => (
       </div>
       <p>{t.story.text}</p>
     </div>
-    <Photo t={t} name="hall" sizes="100vw" className="opening" />
+    <div className="story-photos">
+      <Photo t={t} name="loft" sizes="(max-width: 860px) 100vw, 50vw" />
+      <Photo t={t} name="window" sizes="(max-width: 860px) 100vw, 50vw" />
+    </div>
     <p className="caption">{t.story.caption}</p>
   </section>
 );

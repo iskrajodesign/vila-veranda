@@ -46,7 +46,7 @@ export function Offer({ lang, t }: { lang: Lang; t: Dictionary["offer"] }) {
   return (
     <dialog ref={dialog} className="offer" aria-labelledby="offer-title" onClose={remember} onClick={(e) => { if (e.target === e.currentTarget) close(); }}>
       <div className="offer-box">
-        <Image src={photos.table} alt="" fill sizes="(max-width: 860px) 100vw, 900px" />
+        <Image src={photos.booth} alt="" fill sizes="(max-width: 860px) 100vw, 900px" />
         <button type="button" className="offer-close" onClick={close}>{t.close}</button>
         <h2 id="offer-title" tabIndex={-1}><span>{t.title}</span></h2>
         <div className="offer-text">

@@ -4,7 +4,7 @@ import type { SectionProps } from "./types";
 
 export const Hero = ({ lang, t }: SectionProps) => (
   <section id="top" className="hero">
-    <Photo t={t} name="room" sizes="100vw" priority />
+    <Photo t={t} name="hall" sizes="100vw" priority />
     <div className="hero-text">
       <h1><span className="sr-only">{t.name}. </span>{t.hero.title}</h1>
       <em>{t.hero.tagline}</em>

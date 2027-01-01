@@ -1,6 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import { useRef } from "react";
+import logo from "@/images/logo.png";
 import type { Dictionary, Lang } from "@/content";
 
 const sections = ["story", "menu", "gallery", "contact", "reservations"] as const;
@@ -30,7 +32,7 @@ export function Header({ lang, t, home = false, path = "" }: { lang: Lang; t: Di
     <>
       <header className="header">
         <a className="skip" href="#main">{t.skip}</a>
-        <a className="wordmark" href={home ? "#top" : base}>{t.name}</a>
+        <a className="logo" href={home ? "#top" : base}><Image src={logo} alt={t.name} sizes="160px" preload /></a>
         <nav aria-label={t.nav.label}>{links}</nav>
         {language}
         <button type="button" className="burger" aria-label={t.nav.open} onClick={() => dialog.current?.showModal()}><i /><i /></button>

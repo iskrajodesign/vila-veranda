@@ -4,6 +4,7 @@ import { join } from "node:path";
 
 rmSync("preview", { recursive: true, force: true });
 mkdirSync("preview");
+cpSync("out/icon.png", "preview/icon.png");
 cpSync("out/_next", "preview/next", { recursive: true });
 
 const pages = { "mk.html": "index.html", "en.html": "en.html" };
@@ -12,6 +13,7 @@ for (const lang of ["mk", "en"]) for (const page of ["menu", "privacy", "terms"]
 const links = (text) =>
   text
     .replaceAll("/_next/", "./next/")
+    .replaceAll("/icon.png", "./icon.png")
     .replace(/href=(\\?")\/(mk|en)(?:\/(menu|privacy|terms))?(#[a-z-]+)?\\?"/g, (_, q, lang, page, hash = "") =>
       `href=${q}./${page ? `${lang}-${page}` : lang === "mk" ? "index" : "en"}.html${hash}${q}`);
 

@@ -6,7 +6,7 @@ import { photos } from "@/content/photos";
 import type { SectionProps } from "./types";
 
 // По една фотографија за секоја категорија, по истиот ред.
-const stage = ["grill", "meat", "pot", "salad"] as const;
+const stage = ["grill", "meat", "beans", "salad"] as const;
 
 export function Menu({ lang, t }: SectionProps) {
   const [active, setActive] = useState(0);
