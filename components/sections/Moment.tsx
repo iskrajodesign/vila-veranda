@@ -5,7 +5,7 @@ import type { SectionProps } from "./types";
 export const Moment = ({ t }: SectionProps) => (
   <section id="moment" className="moment">
     <h2>{t.moment}</h2>
-    <Photo t={t} name="steak" sizes="100vw" className="opening" />
+    <Photo t={t} name="steak" sizes="100vw" />
     <a className="button outline" href="#reservations">{t.actions.reserve}</a>
     <div className="events">
       <h3 className="label">{t.events.label}</h3>
