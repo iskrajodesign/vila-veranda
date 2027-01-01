@@ -27,7 +27,7 @@ export const en: Dictionary = {
   story: {
     label: "Our story",
     title: "Experience that continues.",
-    text: "Veranda is a restaurant in Skopje. Behind us are weddings, events, restaurant hospitality and catering. In 2027 we begin a new chapter.",
+    text: "Veranda is a restaurant in Skopje with a long tradition. Behind us are weddings, events, restaurant hospitality and catering. In 2027 we begin a new chapter.",
     caption: "A new place. The same passion for hospitality.",
   },
   menu: {
