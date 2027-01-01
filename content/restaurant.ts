@@ -1,0 +1,61 @@
+// Сите податоци за ресторанот се тука. null значи дека податокот уште го чекаме:
+// на страницата се појавува жолта ознака, а `npm run check:release` не поминува.
+export const restaurant = {
+  name: { mk: "Вила Веранда", en: "Villa Veranda" },
+  street: { mk: "Булевар Илинден", en: "Ilinden Boulevard" },
+  streetNumber: "95",
+  postcode: "1000",
+  city: { mk: "Скопје", en: "Skopje" },
+  phone: { display: "078 267 881", link: "+38978267881" },
+  email: null as string | null,
+  facebook: null as string | null, // целосна адреса
+  instagram: null as string | null, // целосна адреса
+  legalEntity: null as string | null,
+  timeZone: "Europe/Skopje",
+};
+
+/** Отворање и затворање во минути од почетокот на денот. 25:00 е 01:00 следниот ден. */
+export type Hours = { open: number; close: number } | null;
+
+const h = (n: number) => n * 60;
+
+/** Индекс 0 е недела, како во Date.getUTCDay(). */
+export const weekHours: Hours[] = [
+  { open: h(9), close: h(24) },
+  null,
+  { open: h(9), close: h(24) },
+  { open: h(9), close: h(24) },
+  { open: h(9), close: h(24) },
+  { open: h(9), close: h(25) },
+  { open: h(9), close: h(25) },
+];
+
+/** Оценката е од претходната локација и така мора да пишува на страницата. */
+export const rating = { value: 4.4, count: 458 };
+
+/** Само текстови што ни ги дал ресторанот. Под секој пишува од каде е. До три, празните места се означени. */
+export const reviews: { text: { mk: string; en: string }; from: { mk: string; en: string }; initials: string; confirmed: boolean }[] = [
+  {
+    text: {
+      mk: "Висококвалитетна скара на жар. Специјалитети од месо. Домашни готвени јадења. Салати и мезиња. Секогаш свежо и квалитетно.",
+      en: "High-quality charcoal grill. Meat specialities. Home-cooked dishes. Salads and meze. Always fresh, always good quality.",
+    },
+    from: { mk: "Веранда Илинденска", en: "Veranda Ilindenska" },
+    initials: "ZT",
+    // Да се потврди пред објавување.
+    confirmed: false,
+  },
+];
+
+/** Јадења и цени по категорија, по редот од content/mk.ts. null додека не стигне менито. */
+export const dishes: { name: { mk: string; en: string }; price: number }[][] | null = null;
+
+/** Предложени вредности. Ресторанот треба да ги потврди пред да работи проверката. */
+export const bookingRules = {
+  confirmed: false,
+  slotMinutes: 30,
+  lastSeatingBeforeClose: 90,
+  leadMinutes: 60,
+  maxPartyOnline: 8,
+  daysAhead: 28,
+};

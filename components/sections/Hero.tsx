@@ -1,0 +1,15 @@
+import { Photo } from "@/components/Photo";
+import { restaurant } from "@/content/restaurant";
+import type { SectionProps } from "./types";
+
+export const Hero = ({ lang, t }: SectionProps) => (
+  <section id="top" className="hero">
+    <Photo t={t} name="room" sizes="100vw" priority />
+    <div className="hero-text">
+      <h1><span className="sr-only">{t.name}. </span>{t.hero.title}</h1>
+      <em>{t.hero.tagline}</em>
+      <p>{restaurant.street[lang]} {restaurant.streetNumber}, {restaurant.city[lang]}</p>
+    </div>
+    <a className="button" href="#reservations">{t.actions.reserve}</a>
+  </section>
+);
