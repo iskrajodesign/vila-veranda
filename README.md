@@ -5,6 +5,6 @@
 - Сите податоци за ресторанот се во `content/restaurant.ts`, текстовите во `content/mk.ts` и `content/en.ts`.
 - `npm install`, па `npm run dev` за работа.
 - `npm run check:release` кажува што уште недостига пред објавување.
-- `npm run pages` ја прави статичната верзија во `docs/`, за GitHub Pages (гранка `main`, папка `/docs`).
+- `npm run pages` ја прави статичната верзија за GitHub Pages (`index.html`, `en.html`, `next/` и истото во `docs/`). Овие датотеки не се менуваат рачно.
 
 Онлајн резервацијата е проба. Ништо не се зачувува и не се испраќа.
