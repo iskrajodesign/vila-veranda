@@ -6,8 +6,8 @@ import { photos } from "@/content/photos";
 import { temporaryPhotos } from "@/content/temporary";
 import type { SectionProps } from "./types";
 
-/** Распоред: лево две мали над една голема, десно две една под друга, долу ред од три. Редот ги следи местата во globals.css. */
-const mosaic = ["eggs", "cheese", "stew", "loft", "spoon", "pot", "soup", "bread"] as const;
+/** Само слики што ги нема во другите секции. Распоред: лево две мали над една голема, десно две една под друга, долу ред од три. Редот ги следи местата во globals.css. */
+const mosaic = ["eggs", "cheese", "stew", "soup", "spoon", "pot", "spread", "bread"] as const;
 
 export function Gallery({ t }: SectionProps) {
   const [current, setCurrent] = useState(0);

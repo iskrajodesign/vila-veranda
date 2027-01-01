@@ -12,10 +12,11 @@ import pot from "@/images/pot.jpg";
 import salad from "@/images/salad.jpg";
 import soup from "@/images/soup.jpg";
 import spoon from "@/images/spoon.jpg";
+import spread from "@/images/spread.jpg";
 import steak from "@/images/steak.jpg";
 import stew from "@/images/stew.jpg";
 import byWindow from "@/images/window.jpg";
 import type { Dictionary } from "@/content";
 
 export type PhotoKey = keyof Dictionary["photos"];
-export const photos: Record<PhotoKey, StaticImageData> = { beans, booth, bread, cheese, eggs, grill, hall, loft, meat, pot, salad, soup, spoon, steak, stew, window: byWindow };
+export const photos: Record<PhotoKey, StaticImageData> = { beans, booth, bread, cheese, eggs, grill, hall, loft, meat, pot, salad, soup, spoon, spread, steak, stew, window: byWindow };

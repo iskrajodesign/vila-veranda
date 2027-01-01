@@ -39,7 +39,7 @@ export const en: Dictionary = {
     allergens: "Please ask our staff about allergens.",
   },
   moment: "Make it a moment.",
-  events: { label: "Celebrations", text: "A birthday, an anniversary or dinner with everyone you love. Call us and we will arrange your celebration together." },
+  events: { label: "Celebrations", lead: "A birthday, an anniversary or dinner with everyone you love.", text: "Call us and we will arrange your celebration together." },
   reviews: {
     title: "What our guests say",
     basedOn: "Based on", count: "reviews of our previous location", seeOn: "See on Google",
@@ -61,6 +61,7 @@ export const en: Dictionary = {
     salad: "Salad with tomato, olives and red onion",
     soup: "Soup with parsley and hot peppers",
     spoon: "A spoonful of baked beans",
+    spread: "Whipped cheese with chilli flakes",
     steak: "Bone-in grilled meat with potatoes and rocket",
     stew: "Meat stew in a large earthenware pot",
     window: "Soup and warm bread on a table by the window",

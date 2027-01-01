@@ -18,7 +18,7 @@ export function Menu({ lang, t }: SectionProps) {
         <p className="menu-lead">{t.menu.text}</p>
         <div className="categories">
           {t.menu.categories.map((name, i) => (
-            <button key={name} type="button" aria-pressed={active === i} onClick={() => setActive(i)} onMouseEnter={() => setActive(i)}>{name}</button>
+            <button key={name} type="button" aria-pressed={active === i} onClick={() => setActive(i)}>{name}</button>
           ))}
         </div>
         <a className="text-link" href={`/${lang}/menu`}>{t.actions.fullMenu}</a>

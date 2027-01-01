@@ -10,6 +10,7 @@ export const Moment = ({ t }: SectionProps) => (
     <div className="events">
       <h3 className="label">{t.events.label}</h3>
       <div>
+        <p className="events-lead">{t.events.lead}</p>
         <p>{t.events.text}</p>
         <a href={`tel:${restaurant.phone.link}`}>{restaurant.phone.display}</a>
       </div>
