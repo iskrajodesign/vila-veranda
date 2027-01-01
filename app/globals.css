@@ -25,6 +25,7 @@ button { cursor: pointer; }
 a { color: inherit; text-underline-offset: 6px; text-decoration-thickness: 1px; }
 fieldset { border: 0; padding: 0; margin: 0; }
 address { font-style: normal; }
+main:focus:focus-visible, section:focus:focus-visible { outline: 0; }
 :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 section { position: relative; }
 main > section { padding: clamp(76px, 11vw, 184px) var(--pad); }

@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { notFound } from "next/navigation";
+import { CleanUrl } from "@/components/CleanUrl";
 import { getDictionary, isLang, languages } from "@/content";
 import "../globals.css";
 
@@ -32,7 +33,7 @@ export default async function Layout({ children, params }: LayoutProps<"/[lang]"
   if (!isLang(lang)) notFound();
   return (
     <html lang={lang} className={[forumCyrillic, forumLatin, italic, text].map((f) => f.variable).join(" ")}>
-      <body>{children}</body>
+      <body>{children}<CleanUrl /></body>
     </html>
   );
 }
