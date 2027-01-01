@@ -1,4 +1,5 @@
 import { Photo } from "@/components/Photo";
+import { Sentences } from "@/components/Sentences";
 import type { SectionProps } from "./types";
 
 export const Story = ({ t }: SectionProps) => (
@@ -14,6 +15,6 @@ export const Story = ({ t }: SectionProps) => (
       <Photo t={t} name="loft" sizes="(max-width: 860px) 100vw, 50vw" />
       <Photo t={t} name="window" sizes="(max-width: 860px) 100vw, 50vw" />
     </div>
-    <p className="caption">{t.story.caption}</p>
+    <p className="caption"><Sentences text={t.story.caption} /></p>
   </section>
 );

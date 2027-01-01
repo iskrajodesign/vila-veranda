@@ -2,6 +2,7 @@ import Image from "next/image";
 import sign from "@/images/sign.jpg";
 import type { Dictionary, Lang } from "@/content";
 import { restaurant as r } from "@/content/restaurant";
+import { Sentences } from "./Sentences";
 import { Social } from "./Social";
 
 const sections = ["story", "menu", "gallery", "contact", "reservations"] as const;
@@ -23,7 +24,7 @@ export const Footer = ({ lang, t }: { lang: Lang; t: Dictionary }) => (
         <h2 className="label">{t.footer.contact}</h2>
         <address>
           {t.fullName}<br />
-          {r.street[lang]} {r.streetNumber}<br />
+          {r.street[lang]}{"\u00a0"}{r.streetNumber}<br />
           {r.postcode} {r.city[lang]}<br />
           <a href={`tel:${r.phone.link}`}>{r.phone.display}</a><br />
           <a href={`mailto:${r.email}`}>{r.email}</a>
@@ -35,7 +36,7 @@ export const Footer = ({ lang, t }: { lang: Lang; t: Dictionary }) => (
       </div>
     </div>
     <div className="footer-legal">
-      <p>© {new Date().getFullYear()} {t.fullName}. {t.footer.rights}</p>
+      <p><Sentences text={`© ${new Date().getFullYear()} ${t.fullName}. ${t.footer.rights}`} /></p>
       <nav aria-label={t.footer.rules}>
         <a href={`/${lang}/privacy`}>{t.footer.privacy}</a>
         <a href={`/${lang}/privacy#cookies`}>{t.footer.cookies}</a>

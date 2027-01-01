@@ -2,23 +2,21 @@ import type { Dictionary } from "./types";
 
 export const en: Dictionary = {
   meta: {
-    title: "Veranda Ilindenska, restaurant in Skopje",
+    title: "Veranda, restaurant in Skopje",
     description: "A restaurant on Ilinden Boulevard in Skopje. Charcoal grill, home-cooked dishes, salads and meze. Reservations by phone and online.",
   },
   skip: "Skip to content",
   nav: { story: "Story", menu: "Menu", gallery: "Gallery", contact: "Contact", reservations: "Reservations", open: "Open navigation", close: "Close", label: "Main navigation" },
   language: { switchTo: "МК", label: "Префрли на македонски" },
   actions: { reserve: "Reserve your table", fullMenu: "See the full menu", call: "Call us", back: "Back to home" },
-  name: "Veranda Ilindenska",
-  kind: "Restaurant",
-  fullName: "Veranda Ilindenska Restaurant",
-  shortName: "Veranda Restaurant",
+  name: "Veranda",
+  fullName: "Veranda Restaurant",
   logo: "Logo: Veranda Ilindenska, carved in wood",
   temporary: "Temporary picture",
   offer: {
     title: "Old New Year's Eve",
     date: "Wednesday, 13 January 2027",
-    text: "One more reason to raise a glass. Celebrate at Veranda Ilindenska with charcoal grill, meze and the people you love.",
+    text: "One more reason to raise a glass. Celebrate at Veranda with charcoal grill, meze and the people you love.",
     evening: "The evening",
     missing: "programme, menu and price from the restaurant",
     reserve: "Reserve",
@@ -29,7 +27,7 @@ export const en: Dictionary = {
   story: {
     label: "Our story",
     title: "Experience that continues.",
-    text: "Veranda Ilindenska is a restaurant in Skopje. Behind us are weddings, events, restaurant hospitality and catering. In 2027 we begin a new chapter.",
+    text: "Veranda is a restaurant in Skopje. Behind us are weddings, events, restaurant hospitality and catering. In 2027 we begin a new chapter.",
     caption: "A new place. The same passion for hospitality.",
   },
   menu: {
@@ -122,7 +120,7 @@ export const en: Dictionary = {
     draft: "Draft. The restaurant must confirm this text before publication.",
     privacyTitle: "Privacy policy",
     privacy: [
-      ["Who processes your data", "Your data is processed by Veranda Ilindenska restaurant, Ilinden Boulevard 95, 1000 Skopje, phone 078 267 881, email info@villa-veranda.mk."],
+      ["Who processes your data", "Your data is processed by Veranda restaurant, Ilinden Boulevard 95, 1000 Skopje, phone 078 267 881, email info@villa-veranda.mk."],
       ["What we collect", "For an online reservation: full name, phone, email, date, time and number of guests. We do not ask for payment details."],
       ["Why we need it", "To confirm your reservation and to let you know if anything changes. Without it we cannot take a reservation online. We do not use it for advertising."],
       ["Who can see it", "The staff who handle reservations, and the companies that run the site and its email for us. We do not sell it or pass it on to others."],
@@ -133,7 +131,7 @@ export const en: Dictionary = {
     ],
     termsTitle: "Terms of use",
     terms: [
-      ["About this site", "This site belongs to Veranda Ilindenska restaurant in Skopje. By using it you accept these terms."],
+      ["About this site", "This site belongs to Veranda restaurant in Skopje. By using it you accept these terms."],
       ["Reservations", "A reservation is valid once you receive a confirmation. You can cancel it with the link in the confirmation or by phone."],
       ["Correct details", "Please enter correct details when you reserve, so that we can reach you if anything changes."],
       ["Menu, prices and opening hours", "The menu, prices and opening hours may change. Those published on the day of your visit apply."],

@@ -1,4 +1,5 @@
 import { Missing } from "@/components/Missing";
+import { Sentences } from "@/components/Sentences";
 import { rating, reviews } from "@/content/restaurant";
 import { ReviewCards } from "./ReviewCards";
 import type { SectionProps } from "./types";
@@ -37,7 +38,7 @@ export const Reviews = ({ lang, t }: SectionProps) => (
         <li key={r.text.mk}>
           <div><span className="initials" aria-hidden>{r.initials}</span><p><b>{r.initials}</b>{r.confirmed ? r.from[lang] : <Missing>{r.from[lang]}</Missing>}</p><Google size={20} /></div>
           {r.stars && <Stars value={r.stars} />}
-          <blockquote>{r.text[lang]}</blockquote>
+          <blockquote><Sentences text={r.text[lang]} /></blockquote>
         </li>
       ))}
       {Array.from({ length: Math.max(0, 3 - reviews.length) }, (_, i) => (

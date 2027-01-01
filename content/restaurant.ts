@@ -1,7 +1,7 @@
 // Сите податоци за ресторанот се тука. null значи дека податокот уште го чекаме:
 // на страницата се појавува жолта ознака, а `npm run check:release` не поминува.
 export const restaurant = {
-  name: { mk: "Веранда Илинденска", en: "Veranda Ilindenska" },
+  name: { mk: "Веранда", en: "Veranda" },
   street: { mk: "Булевар Илинден", en: "Ilinden Boulevard" },
   streetNumber: "95",
   postcode: "1000",
@@ -34,7 +34,7 @@ export const weekHours: Hours[] = [
 export const rating = {
   value: 4.4,
   count: 458,
-  place: { mk: "Веранда Илинденска", en: "Veranda Ilindenska" },
+  place: { mk: "Веранда", en: "Veranda" },
   url: "https://www.google.com/maps/search/?api=1&query=Veranda+Ilindenska+Skopje",
 };
 

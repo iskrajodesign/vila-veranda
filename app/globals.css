@@ -29,6 +29,9 @@ address { font-style: normal; }
 section { position: relative; }
 main > section { padding: clamp(76px, 11vw, 184px) var(--pad); }
 
+.sentence { display: inline-block; }
+p, blockquote { text-wrap: pretty; }
+a[href^="tel:"] { white-space: nowrap; }
 h1, h2 { font-family: var(--forum); line-height: 1.02; text-wrap: balance; }
 h2 { font-size: clamp(2.625rem, 6.2vw, 6.5rem); }
 em, blockquote { font-family: var(--italic); font-style: italic; font-weight: 300; }
@@ -38,6 +41,7 @@ em, blockquote { font-family: var(--italic); font-style: italic; font-weight: 30
 .sand .label, .cream .label { color: var(--bronze); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .missing { background: var(--note); color: #3a3010; padding: 0 0.3em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.legal .missing { display: inline-block; }
 .text-link { display: inline-block; padding-block: 10px; }
 
 .button {
@@ -58,8 +62,7 @@ em, blockquote { font-family: var(--italic); font-style: italic; font-weight: 30
 .header nav { display: flex; gap: inherit; }
 .header nav a, .language { color: var(--gold); padding-block: 12px; }
 .header nav a:hover, .language:hover, .footer a:hover { text-decoration: underline; text-underline-offset: 6px; }
-.logo { margin-right: auto; display: flex; align-items: center; gap: 14px; }
-.logo span { color: var(--gold); font-size: 1.125rem; border-left: 1px solid var(--line); padding-left: 14px; }
+.logo { margin-right: auto; }
 .logo img { width: auto; height: calc(var(--bar) - 14px); }
 .language { min-width: 44px; text-align: center; }
 .burger { display: none; width: 44px; height: 44px; place-content: center; gap: 9px; }
@@ -337,4 +340,14 @@ dd { font: 400 1.375rem/1.35 var(--forum); white-space: nowrap; }
   .mobile-bar a { display: grid; place-items: center; min-height: 58px; color: var(--gold); text-align: center; text-decoration: none; }
   .mobile-bar a:last-child { background: var(--gold); color: var(--olive); }
 }
-@media (max-width: 480px) { .logo span { display: none; } }
+@media (max-width: 860px) {
+  p:not(.legal p), blockquote { text-wrap: balance; }
+  address a, .hint a { display: inline-block; padding-block: 6px; }
+  .events > div > a { display: inline-block; padding-block: 8px; }
+}
+@media (max-width: 345px) {
+  h2 { font-size: 1.875rem; }
+  dl > div { font-size: 1rem; }
+  dd { font-size: 1.125rem; }
+  .footer-main { grid-template-columns: minmax(0, 1fr); }
+}

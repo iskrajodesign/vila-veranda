@@ -9,7 +9,7 @@ export const Contact = ({ lang, t }: SectionProps) => (
     <div>
       <h2>{t.contact.title}</h2>
       <address>
-        {r.street[lang]} {r.streetNumber}<br />
+        {r.street[lang]}{"\u00a0"}{r.streetNumber}<br />
         {r.postcode} {r.city[lang]}<br />
         <a href={`tel:${r.phone.link}`}>{r.phone.display}</a><br />
         <a href={`mailto:${r.email}`}>{r.email}</a>

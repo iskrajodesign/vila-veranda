@@ -32,7 +32,7 @@ export function Header({ lang, t, home = false, path = "" }: { lang: Lang; t: Di
     <>
       <header className="header">
         <a className="skip" href="#main">{t.skip}</a>
-        <a className="logo" href={home ? "#top" : base}><Image src={logo} alt={t.logo} sizes="170px" preload /><span>{t.kind}</span></a>
+        <a className="logo" href={home ? "#top" : base}><Image src={logo} alt={t.logo} sizes="170px" preload /></a>
         <nav aria-label={t.nav.label}>{links}</nav>
         {language}
         <button type="button" className="burger" aria-label={t.nav.open} onClick={() => dialog.current?.showModal()}><i /><i /></button>
