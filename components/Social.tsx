@@ -24,7 +24,7 @@ export const Social = () => (
   <ul className="social">
     {icons.map(({ name, url, shape }) => {
       const icon = <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden>{shape}</svg>;
-      return <li key={name}>{url ? <a href={url} aria-label={name}>{icon}</a> : <span role="img" aria-label={name}>{icon}</span>}</li>;
+      return <li key={name}>{url ? <a href={url} target="_blank" rel="noopener" aria-label={name}>{icon}</a> : <span role="img" aria-label={name}>{icon}</span>}</li>;
     })}
   </ul>
 );

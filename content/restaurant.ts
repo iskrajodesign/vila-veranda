@@ -8,7 +8,7 @@ export const restaurant = {
   city: { mk: "Скопје", en: "Skopje" },
   phone: { display: "078 267 881", link: "+38978267881" },
   email: "info@villa-veranda.mk",
-  facebook: null as string | null, // целосна адреса
+  facebook: "https://www.facebook.com/VerandaIlindenska" as string | null, // целосна адреса
   instagram: null as string | null, // целосна адреса
   legalEntity: null as string | null,
   timeZone: "Europe/Skopje",
