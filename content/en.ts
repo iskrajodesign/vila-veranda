@@ -10,6 +10,8 @@ export const en: Dictionary = {
   language: { switchTo: "МК", label: "Префрли на македонски" },
   actions: { reserve: "Reserve your table", fullMenu: "See the full menu", call: "Call us", back: "Back to home" },
   name: "Villa Veranda",
+  kind: "Restaurant",
+  fullName: "Villa Veranda Restaurant",
   logo: "Logo: Veranda Ilindenska, carved in wood",
   temporary: "Temporary picture",
   offer: {
@@ -26,7 +28,7 @@ export const en: Dictionary = {
   story: {
     label: "Our story",
     title: "Experience that continues.",
-    text: "Behind us are weddings, events, restaurant hospitality and catering. In 2027 we begin a new chapter.",
+    text: "Villa Veranda is a restaurant in Skopje. Behind us are weddings, events, restaurant hospitality and catering. In 2027 we begin a new chapter.",
     caption: "A new place. The same passion for hospitality.",
   },
   menu: {

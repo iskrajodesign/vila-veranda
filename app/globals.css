@@ -11,7 +11,7 @@
   --note: #f0e2b4;
   --forum: var(--forum-latin), var(--forum-cyrillic), serif;
   --pad: clamp(18px, 3.2vw, 56px);
-  --bar: 76px;
+  --bar: 98px;
 }
 
 * { box-sizing: border-box; min-width: 0; }
@@ -58,8 +58,9 @@ em, blockquote { font-family: var(--italic); font-style: italic; font-weight: 30
 .header nav { display: flex; gap: inherit; }
 .header nav a, .language { color: var(--gold); padding-block: 12px; }
 .header nav a:hover, .language:hover, .footer a:hover { text-decoration: underline; text-underline-offset: 6px; }
-.logo { margin-right: auto; }
-.logo img { width: auto; height: 54px; }
+.logo { margin-right: auto; display: flex; align-items: center; gap: 14px; }
+.logo span { color: var(--gold); font-size: 1.125rem; border-left: 1px solid var(--line); padding-left: 14px; }
+.logo img { width: auto; height: calc(var(--bar) - 14px); }
 .language { min-width: 44px; text-align: center; }
 .burger { display: none; width: 44px; height: 44px; place-content: center; gap: 9px; }
 .burger i { display: block; width: 28px; height: 1.5px; background: var(--gold); }
@@ -79,6 +80,7 @@ main > .hero { height: calc(100svh - var(--bar)); min-height: 600px; padding: 0 
 }
 .hero-text { display: grid; gap: clamp(4px, 1vh, 10px); padding-block: clamp(18px, 3vh, 34px); }
 .hero h1 { font-size: clamp(2.5rem, 5.6vw, 5.75rem); letter-spacing: 0.03em; text-transform: uppercase; }
+.hero h1 small { display: block; font: 1.25rem/1.5 var(--text); letter-spacing: 0.02em; text-transform: none; color: var(--gold); margin-bottom: 4px; }
 .hero em { font-size: clamp(1.5625rem, 2.7vw, 2.625rem); line-height: 1.2; color: var(--gold); }
 .hero-text p { font-size: 1rem; letter-spacing: 0.1em; text-transform: uppercase; }
 /* Компјутер: целата насловна, со копчето, собира на еден екран. */
@@ -304,10 +306,9 @@ dd { font: 400 1.375rem/1.35 var(--forum); white-space: nowrap; }
 }
 
 @media (max-width: 860px) {
-  :root { --bar: 64px; }
+  :root { --bar: 76px; }
   .header nav { display: none; }
   .burger { display: grid; }
-  .logo img { height: 46px; }
   main > .hero { min-height: 540px; }
   .story-head, .menu, .events, .reviews, .reservations, .contact, .menu-list section { grid-template-columns: minmax(0, 1fr); }
   .story .photo, .contact .photo, .stage { height: 112vw; max-height: 74svh; }
@@ -336,3 +337,4 @@ dd { font: 400 1.375rem/1.35 var(--forum); white-space: nowrap; }
   .mobile-bar a { display: grid; place-items: center; min-height: 58px; color: var(--gold); text-align: center; text-decoration: none; }
   .mobile-bar a:last-child { background: var(--gold); color: var(--olive); }
 }
+@media (max-width: 480px) { .logo span { display: none; } }
